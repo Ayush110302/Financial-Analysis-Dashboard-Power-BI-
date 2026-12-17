@@ -4,7 +4,8 @@ An interactive Power BI dashboard for exploring financial transactions by time, 
 
 ## Preview
 
-
+overview Analysis Snapshot
+https://github.com/Ayush110302/Financial-Analysis-Dashboard-Power-BI-/blob/main/Snapshot%20of%20Dashboard.png
 
 ## Objective
 To give a single view of transaction value, volume, fees and tax, and to show where the money comes from and how many transactions do not succeed.
