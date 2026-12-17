@@ -56,4 +56,4 @@ M.Sc. Data Science, Vellore Institute of Technology
 
 ## Preview
 
-overview Analysis Snapshot - (https://github.com/Ayush110302/Financial-Analysis-Dashboard-Power-BI-/blob/main/Snapshot%20of%20Dashboard.png)
+![Overview Analysis](https://github.com/Ayush110302/Financial-Analysis-Dashboard-Power-BI-/blob/main/Snapshot%20of%20Dashboard.png)
